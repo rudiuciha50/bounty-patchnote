@@ -1,0 +1,1 @@
+Write one line, at most 180 characters: a patch note for Planet Earth v2.0 that reads like a real changelog entry and lands a laugh on the last turn.
